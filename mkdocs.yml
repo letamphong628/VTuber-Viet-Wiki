@@ -1,0 +1,14 @@
+site_name: VTuber Việt Wiki
+site_url: https://vtubervietwiki.github.io/
+
+theme:
+  name: material
+  language: vi
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - search.suggest
+    - search.highlight
+
+nav:
+  - Trang chủ: index.md
