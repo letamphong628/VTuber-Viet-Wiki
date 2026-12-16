@@ -64,7 +64,7 @@ Tại Việt Nam, cộng đồng VTuber đang phát triển rất nhanh với nh
 
 ---
 
-## :material-hand-heart-outline: Nguyên tắc biên soạn & Đóng góp
+## :material-hand-heart-outline: Nguyên tắc biên soạn
 
 Để giữ cho Wiki luôn văn minh và đáng tin cậy, mọi bài viết tại đây đều hướng tới các tiêu chuẩn sau:
 
@@ -73,9 +73,6 @@ Tại Việt Nam, cộng đồng VTuber đang phát triển rất nhanh với nh
 | **Chính xác** | Ưu tiên thông tin được công bố chính thức từ chính VTuber hoặc đơn vị quản lý. |
 | **Tôn trọng quyền riêng tư** | Tuyệt đối không đăng tải thông tin đời tư cá nhân (PL/Doxxing) không được công khai. |
 | **Khách quan** | Trình bày trung lập, rõ ràng, tránh các nội dung gây tranh cãi hoặc công kích cá nhân. |
-
-!!! tip "Bạn muốn đóng góp hoặc bổ sung thông tin?"
-    Trang Wiki luôn hoan nghênh mọi ý kiến đóng góp, sửa lỗi chính tả hoặc bổ sung hồ sơ VTuber mới. Bạn có thể gửi yêu cầu chỉnh sửa trực tiếp trên kho lưu trữ GitHub của dự án.
 
 ---
 
