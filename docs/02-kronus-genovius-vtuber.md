@@ -1,6 +1,10 @@
-# 🛡️ Kronus Genovius
+<p align="center">
+  <img src="./images/IMG_0092*" alt="Kronus Genovius" width="260" />
+</p>
 
-<p align="left">
+<h1 align="center">🛡️ Kronus Genovius</h1>
+
+<p align="center">
   <a href="https://youtube.com/@kronusgenovius" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
@@ -18,7 +22,11 @@
   </a>
 </p>
 
-> *"VTuber Khiên Bếu mang tiếng cười cho mọi nhà!"*
+<p align="center">
+  <em>"VTuber Khiên Bếu mang tiếng cười cho mọi nhà!"</em>
+</p>
+
+---
 
 **Kronus Genovius** (thường gọi là **Kro**) là một nam **VTuber Việt Nam** hoạt động tự do, chính thức ra mắt vào ngày **17 tháng 12 năm 2022**. Nổi tiếng với hình tượng "chiếc khiên biết nói" mang nguồn năng lượng hài hước, lầy lội cùng khả năng sử dụng linh hoạt ba ngôn ngữ (**tiếng Việt, tiếng Anh, tiếng Pháp**), Kronus là một trong những nam VTuber có tốc độ tăng trưởng nổi bật hàng đầu trong cộng đồng VTuber Việt Nam.
 
