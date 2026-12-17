@@ -1,4 +1,4 @@
-# 🇻🇳 Danh sách các VTuber Việt Nam
+# Danh sách các VTuber Việt Nam
 
 Trang tổng hợp các **VTuber (Virtual YouTuber) Việt Nam** tiêu biểu, được sắp xếp theo quy mô cộng đồng và giai đoạn hoạt động — từ những gương mặt lớn hàng đầu, các dự án chuyên nghiệp đến các VTuber indie và thế hệ mới ra mắt (2025–2026).
 
