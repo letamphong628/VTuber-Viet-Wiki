@@ -28,7 +28,6 @@ theme:
         icon: material/brightness-4
         name: Chuyển sang chế độ sáng
   features:
-    - navigation.instant
     - navigation.tracking
     - navigation.top
     - navigation.expand
