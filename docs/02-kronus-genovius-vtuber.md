@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./images/IMG_0093*" alt="Kronus Genovius" width="260" />
+  <img src="./images/IMG_0093.jpeg" alt="Kronus Genovius" width="260" />
 </p>
 
 <h1 align="center">🛡️ Kronus Genovius</h1>
