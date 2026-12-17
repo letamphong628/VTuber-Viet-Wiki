@@ -30,7 +30,6 @@ theme:
   features:
     - navigation.tracking
     - navigation.top
-    - navigation.expand
     - navigation.indexes
     - search.suggest
     - search.highlight
