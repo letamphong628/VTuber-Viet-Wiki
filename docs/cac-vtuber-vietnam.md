@@ -97,8 +97,8 @@ Trang tổng hợp các **VTuber (Virtual YouTuber) Việt Nam** tiêu biểu, �
 | Ảnh | Tên VTuber | Đơn vị cũ | Ghi chú |
 | :---: | :--- | :--- | :--- |
 | <img src="https://unavatar.io/x/KisakiTencha" alt="Kisaki Thiên Trà" width="60" height="60" style="border-radius:50%;object-fit:cover;" /> | **Kisaki Thiên Trà** | NIJIGEN *(Gen 2)* | Hoạt động từ 04/2022 đến khi tốt nghiệp vào 05/2024; nổi tiếng với chủ đề trà, tiếng Nhật & văn hóa. |
-| 🍮 | **Akatsuki Ban Mai** | NIJIGEN *(Gen 1)* | Một trong hai VTuber đầu tiên của dự án NIJIGEN (cùng Hibiki Du Ca), ghi dấu ấn giai đoạn sơ khai 2020–2021. |
-| 🍆 | **Natsumi Hạ Chi** | NIJIGEN *(Gen 2)* | Cựu thành viên Gen 2 *Colors of Wishes* và nhóm nhạc *Sirens4U* của NIJIGEN. |
+| ? | **Akatsuki Ban Mai** | NIJIGEN *(Gen 1)* | Một trong hai VTuber đầu tiên của dự án NIJIGEN (cùng Hibiki Du Ca), ghi dấu ấn giai đoạn sơ khai 2020–2021. |
+| ? | **Natsumi Hạ Chi** | NIJIGEN *(Gen 2)* | Cựu thành viên Gen 2 *Colors of Wishes* và nhóm nhạc *Sirens4U* của NIJIGEN. |
 
 ---
 
