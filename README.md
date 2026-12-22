@@ -30,5 +30,5 @@
 * **Truy cập trực tuyến:** [https://vtubervietwiki.github.io](https://vtubervietwiki.github.io)
 * **Nội dung chính hiện có:**
   * Giới thiệu tổng quan về VTuber (*VTuber Là Gì?*)
-  * Hồ sơ chi tiết VTuber (khởi đầu với *Kronus Genovius*)
+  * Hồ sơ chi tiết VTuber 
   * Danh sách tổng hợp các VTuber Việt Nam *(mở rộng liên tục)*
