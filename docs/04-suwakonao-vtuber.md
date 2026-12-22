@@ -120,22 +120,31 @@ Do đặc tính loài sứa vốn không có não, mục tiêu tối thượng c
 * **06/10/2024:** Ra mắt MV cover *Tadakimi ni hare (Yorushika - Cloudless)*.
 * **19/10/2024:** Chính thức vượt mốc **100.000 người đăng ký**, tổ chức buổi stream đặc biệt **Unbox Nút Bạc YouTube** (khắc tên *Sứa Có Não* kèm biểu tượng sứa & não) và mở bán bộ vật phẩm (*merchandise*) kỷ niệm 100K sub.
 
-### Năm 2025 – Bùng nổ YouTube Shorts & Giao lưu Offline
+### Năm 2025 – Bùng nổ YouTube Shorts & Giao lưu Festival
 * **16/02/2025:** Tổ chức buổi **Offline Fan Meeting** mừng sinh nhật, trực tiếp gặp gỡ và tặng sô-cô-la tự tay làm cho các Neuron.
 * **17/02/2025:** Tổ chức livestream sinh nhật đặc biệt *Cosplay Mita (MiSide)*, chơi đàn piano và mở quà tặng từ người hâm mộ.
+* **09–10/08/2025:** Góp mặt với tư cách khách mời VTuber Việt Nam tại lễ hội **Nippon Ơi 2025** ở Đà Nẵng.
 * Mở rộng mạnh mẽ tệp khán giả thông qua loạt YouTube Shorts hài hước liên tục đạt từ vài trăm nghìn đến hơn **2 triệu lượt xem**.
 
-### Năm 2026 – Lột xác với Model 3.0 & Góp mặt tại Color Fiesta
+### Năm 2026 – Lột xác với Model 3.0 & Phủ sóng các Festival lớn 3 miền
 * **15/05/2026:** Ra mắt MV cover *JANE DOE (Kenshi Yonezu, Hikaru Utada)* với sự đồng hành đóng góp của cộng đồng donator.
+* **Tháng 06 – 07/2026:** Liên tiếp xuất hiện với vai trò khách mời VTuber tại 3 lễ hội lớn: **Akimitsu: My Adventure with Dra-kun** (Hà Nội), **TouchFes Mizubomb** (Suối Tiên, TP.HCM) và **Hobby Horizon: Singularity** (Sky Expo, TP.HCM) cùng Kiki.
 * **19/09/2026:** Chính thức ra mắt **Model 3.0** (`SUWAKO NAO TRONG DIỆN MẠO HOÀN TOÀN MỚI`), khép lại chặng đường 4 năm gắn bó của Model 2.0.
-* **04–05/10/2026:** Lần đầu tiên được mời tham dự sự kiện ACG **Color Fiesta** và tổ chức buổi stream recap chia sẻ kỷ niệm cùng người hâm mộ.
+* **03–04/10/2026:** Lần đầu tiên góp mặt với vai trò Guest VTuber tại lễ hội **Color Fiesta: Wonderland** ở TP.HCM.
+* **Tháng 12/2026:** Đảm nhận vai trò MC Khách Mời tại sự kiện off-fan screening **Yến Hội Ma Nữ – Cuộc Hẹn Trần Thế** (**12/12/2026**) và tái ngộ khán giả Hà Nội trong đại tiệc cuối năm **Akimitsu: Grand Fes – The F1rst Take** (**20/12/2026**).
 
 ---
 
 ## 🎪 Sự kiện nổi bật
 
-* **Offline Fan Meeting Sinh Nhật (16/02/2025):** Buổi gặp gỡ trực tiếp ấm cúng cùng các Neuron nhân dịp sinh nhật của Sứa, nơi cô nhận nhiều quà tặng kỷ niệm và giao lưu văn nghệ cùng cộng đồng.
-* **Color Fiesta (04–05/10/2026):** Lần đầu tiên Suwako Nao được mời góp mặt tại lễ hội văn hóa giải trí ACG lớn này với nhiều hoạt động giao lưu cùng người hâm mộ.
+* **Offline Fan Meeting Sinh Nhật (16/02/2025):** Buổi gặp gỡ trực tiếp ấm cúng cùng các Neuron nhân dịp sinh nhật của Sứa, nơi cô tặng sô-cô-la tự tay làm, nhận quà kỷ niệm và giao lưu văn nghệ cùng cộng đồng.
+* **Nippon Ơi 2025 (09–10/08/2025 – Da Nang Mikazuki Japanese Resorts & Spa, Đà Nẵng):** Tham dự lễ hội văn hóa Nhật Bản – Cosplay – Anime/Manga lớn nhất miền Trung *(Powered by Hobby Horizon)* với vai trò **Khách mời VTuber Việt Nam**.
+* **Akimitsu: My Adventure with Dra-kun (28/06/2026 – Vincom Mega Mall Royal City, Hà Nội):** Góp mặt với tư cách **Khách mời VTuber** tại lễ hội ACG do Small Studio tổ chức, mở gian hàng giao lưu và gặp gỡ đông đảo Neuron khu vực Hà Nội.
+* **TouchFes Mizubomb (10–12/07/2026 – Khu Du Lịch Văn Hóa Suối Tiên, TP.HCM):** Xuất hiện với vai trò **Khách mời VTuber** tại lễ hội mùa hè chủ đề nước sôi động do OLS, Touch và Flyout Planning phối hợp tổ chức.
+* **Hobby Horizon: Singularity (17–19/07/2026 – Sky Expo Vietnam, TP.HCM):** Đồng hành cùng **Kiki** trong vai trò **Khách mời VTuber** tại một trong những lễ hội văn hóa giải trí và ACG quy mô hàng đầu trong năm.
+* **Color Fiesta: Wonderland (03–04/10/2026 – Sky Expo HCMC, TP.HCM):** Lần đầu tiên được mời tham dự sự kiện Artist Alley & ACG lớn này với tư cách **Guest VTuber**, mang đến nhiều hoạt động giao lưu sôi nổi cùng khán giả miền Nam.
+* **Yến Hội Ma Nữ – Cuộc Hẹn Trần Thế (12/12/2026 – BHD Star Phạm Ngọc Thạch, Hà Nội):** Đảm nhận vai trò **MC Khách Mời** tại sự kiện *Off-Fan Screening* phim điện ảnh *Ma Pháp Thiếu Nữ Madoka Magica: Đêm Walpurgis Xoay Chuyển* do *Madoka Magica VN Fanpage* và *World Simp And Friends* phối hợp tổ chức.
+* **Akimitsu: Grand Fes – The F1rst Take (20/12/2026 – Cung Thiếu Nhi CS2, Cầu Giấy, Hà Nội):** Trở lại sân khấu lễ hội của Small Studio trong không khí Giáng Sinh với tư cách **Khách mời VTuber** (có mã giảm giá vé riêng `SUWAKONAO`), khép lại một năm 2026 hoạt động offline dày đặc.
 
 ---
 
