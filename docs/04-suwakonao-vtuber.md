@@ -1,53 +1,20 @@
-<p align="center">
+# Suwako Nao (Sứa Có Não)
+
+<div align="center">
   <img src="https://vtubervietwiki.github.io/images/sua-co-nao.jpg" alt="Suwako Nao" width="260" />
-</p>
-
-<h1 align="center" Suwako Nao (Sứa Có Não)</h1>
-
-<p align="center">
-  <a href="https://www.youtube.com/@suaconao" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
-  <a href="https://www.facebook.com/SuwakoNao" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="https://www.tiktok.com/@suwakonaovtuber" target="_blank">
-    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
-  </a>
-  <a href="https://twitter.com/NaoSuwako" target="_blank">
-    <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="https://discord.gg/5KxmB837QP" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-  <a href="https://ganknow.com/suwakonao" target="_blank">
-    <img src="https://img.shields.io/badge/Gank-FF6B35?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Gank" />
-  </a>
-</p>
-
-<p align="center">
-  <em>"Một bé sứa sống trong dải ngân hà, thích nghịch đủ trò và đi hút não viewer!"</em>
-</p>
+  <br /><br />
+  <a href="https://www.youtube.com/@suaconao" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.facebook.com/SuwakoNao" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.tiktok.com/@suwakonaovtuber" target="_blank"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://twitter.com/NaoSuwako" target="_blank"><img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://discord.gg/5KxmB837QP" target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://ganknow.com/suwakonao" target="_blank"><img src="https://img.shields.io/badge/Gank-FF6B35?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Gank" /></a>
+  <p><em>"Một bé sứa sống trong dải ngân hà, thích nghịch đủ trò và đi hút não viewer!"</em></p>
+</div>
 
 ---
 
 **Suwako Nao** (thường được biết đến với tên kênh **Sứa Có Não**, gọi thân mật là **Sứa** hoặc **Suwa**) là một nữ **VTuber Việt Nam** hoạt động nổi bật trên nền tảng YouTube từ năm **2021**. Sở hữu hình tượng "bé sứa ngân hà" lầy lội, giọng hát truyền cảm cùng khả năng sử dụng thành thạo tiếng Nhật, Sứa là một trong những nữ VTuber đời đầu có sức ảnh hưởng lớn và đã đạt danh hiệu **Nút Bạc YouTube** trong cộng đồng VTuber Việt Nam.
-
----
-
-## 📑 Mục lục
-
-1. [Hồ sơ nhân vật (Infobox)](#-hồ-sơ-nhân-vật-infobox)
-2. [Cốt truyện & Bối cảnh (Lore)](#-cốt-truyện--bối-cảnh-lore)
-3. [Tính cách & Nội dung kênh](#-tính-cách--nội-dung-kênh)
-4. [Các phiên bản Model & Đội ngũ thiết kế](#-các-phiên-bản-model--đội-ngũ-thiết-kế)
-5. [Lịch sử hoạt động & Cột mốc](#-lịch-sử-hoạt-động--cột-mốc)
-6. [Sự kiện nổi bật](#-sự-kiện-nổi-bật)
-7. [Âm nhạc & Sản phẩm tiêu biểu](#-âm-nhạc--sản-phẩm-tiêu-biểu)
-8. [Cộng đồng người hâm mộ & Hashtag](#-cộng-đồng-người-hâm-mộ--hashtag)
-9. [Thông tin thêm (Trivia)](#-thông-tin-thêm-trivia)
-10. [Quy tắc phòng chat](#-quy-tắc-phòng-chat)
-11. [Liên kết chính thức](#-liên-kết-chính-thức)
 
 ---
 
@@ -84,10 +51,10 @@ Do bản tính loài sứa vốn không có não, mục tiêu tối thượng c�
 
 * **Phong cách cá nhân:** Hài hước, nhí nhảnh, thân thiện và có phần "lầy lội" khi tương tác với người xem. Dù luôn tự nhận mình theo hình tượng *"Seiso, ngây thơ và tri thức"*, Sứa lại thường xuyên tạo ra những màn "tấu hài", đối đáp sắc bén và bị chính các Neuron trêu chọc trên sóng.
 * **Nội dung chủ đạo:**
-  * **Livestream Gaming & Kinh dị:** Trải nghiệm nhiều dòng game cốt truyện, game giải trí và đặc biệt là các tựa game kinh dị/tâm linh (như *MiSide*, *Japan Stigmatized Property*, *Alternate Watch*, *Poppy Playtime*...) cùng các buổi collab sôi động với nhiều VTuber Việt khác (Kronus Genovius, Kiki, Amarynn, Tani Kami, Du Mộng...).
-  * **YouTube Shorts giải trí:** Sản xuất đều đặn các video ngắn cắt từ khoảnh khắc hài hước trên stream, thu hút hàng trăm nghìn đến hơn 2 triệu lượt xem mỗi video.
-  * **Âm nhạc (Cover & Karaoke):** Đầu tư chỉn chu vào các MV cover nhạc Nhật (J-Pop, Anime OST) và nhạc Việt với chất giọng ngọt ngào; thường xuyên tổ chức các buổi stream hát theo chủ đề (như Mini Concert nhạc Ghibli).
-  * **Free Talk & Cosplay:** Giao lưu, kể chuyện cuộc sống tại Nhật Bản, dạy tiếng Nhật và thỉnh thoảng tổ chức các buổi stream đặc biệt như cosplay nhân vật game, chơi đàn piano hoặc unbox quà tặng.
+    * **Livestream Gaming & Kinh dị:** Trải nghiệm nhiều dòng game cốt truyện, game giải trí và đặc biệt là các tựa game kinh dị/tâm linh (như *MiSide*, *Japan Stigmatized Property*, *Alternate Watch*, *Poppy Playtime*...) cùng các buổi collab sôi động với nhiều VTuber Việt khác (Kronus Genovius, Kiki, Amarynn, Tani Kami, Du Mộng...).
+    * **YouTube Shorts giải trí:** Sản xuất đều đặn các video ngắn cắt từ khoảnh khắc hài hước trên stream, thu hút hàng trăm nghìn đến hơn 2 triệu lượt xem mỗi video.
+    * **Âm nhạc (Cover & Karaoke):** Đầu tư chỉn chu vào các MV cover nhạc Nhật (J-Pop, Anime OST) và nhạc Việt với chất giọng ngọt ngào; thường xuyên tổ chức các buổi stream hát theo chủ đề (như Mini Concert nhạc Ghibli).
+    * **Free Talk & Cosplay:** Giao lưu, kể chuyện cuộc sống tại Nhật Bản, dạy tiếng Nhật và thỉnh thoảng tổ chức các buổi stream đặc biệt như cosplay nhân vật game, chơi đàn piano hoặc unbox quà tặng.
 
 ---
 
@@ -105,14 +72,17 @@ Do bản tính loài sứa vốn không có não, mục tiêu tối thượng c�
 ## 🗓️ Lịch sử hoạt động & Cột mốc
 
 ### Năm 2021 – Những bước đi đầu tiên
+
 * Bắt đầu hoạt động trên YouTube với tư cách VTuber Việt Nam, đăng tải các video và buổi phát sóng đầu tiên như *Sứa và chiếc xe đạp bất ổn* (13/11/2021) và *(Not a debut) Hồi phục trí nhớ cho Sứa 10%* (26/11/2021).
 
 ### Năm 2022 – 2023 – Định hình phong cách & Xây dựng cộng đồng Neuron
+
 * Sử dụng **Model 2.0** với tạo hình cô nàng thủ thư đeo kính, nhanh chóng tạo dấu ấn qua các buổi kể chuyện đời sống tại Nhật Bản và livestream giải trí.
 * **02/07/2023:** Ra mắt bản cover *SAY RƯỢU (Yoriyoi / 寄り酔い)*.
 * **31/10/2023:** Phát hành MV cover Halloween *ĐÊM TIỆC ĐIÊN RỒ (Crazy Party Night)*.
 
 ### Năm 2024 – Gia nhập Vietuber Production & Chinh phục Nút Bạc
+
 * **04/03/2024:** Tổ chức buổi livestream đặc biệt kỷ niệm **10.000 người đăng ký** kèm sự kiện Giveaway tri ân khán giả.
 * **30/05/2024:** Được công bố đồng hành cùng dự án **Vietuber Studio (Vietuber Production)** ở thế hệ đầu tiên cùng với Kronus Genovius.
 * **05/06/2024:** Phát hành bản cover *Mặt Trời Của Em (Acoustic ver)*.
@@ -120,11 +90,13 @@ Do bản tính loài sứa vốn không có não, mục tiêu tối thượng c�
 * **19/10/2024:** Chính thức vượt mốc **100.000 người đăng ký**, tổ chức buổi stream đặc biệt **Unbox Nút Bạc YouTube** (khắc tên *Sứa Có Não* kèm biểu tượng sứa & não) và mở bán bộ vật phẩm (*merchandise*) kỷ niệm 100k sub.
 
 ### Năm 2025 – Bùng nổ YouTube Shorts & Giao lưu Offline
+
 * **16/02/2025:** Tổ chức buổi **Offline Fan Meeting** mừng sinh nhật, trực tiếp gặp gỡ và tặng sô-cô-la tự làm cho các Neuron.
 * **17/02/2025:** Tổ chức livestream đặc biệt *Cosplay Mita (MiSide)* mừng sinh nhật, chơi đàn piano và mở quà từ người hâm mộ.
 * Mở rộng mạnh mẽ tệp khán giả thông qua loạt YouTube Shorts hài hước đạt từ vài trăm nghìn đến hơn **2 triệu lượt xem**.
 
 ### Năm 2026 – Lột xác với Model 3.0 & Tham dự lễ hội lớn
+
 * **15/05/2026:** Ra mắt MV cover *JANE DOE (Kenshi Yonezu, Hikaru Utada)* với sự đồng hành đóng góp của cộng đồng donator.
 * **19/09/2026:** Chính thức ra mắt **Model 3.0** (`SUWAKO NAO TRONG DIỆN MẠO HOÀN TOÀN MỚI`), khép lại hành trình 4 năm của Model 2.0.
 * **Tháng 10/2026:** Lần đầu tiên được mời góp mặt giao lưu tại sự kiện ACG **Color Fiesta** (04–05/10/2026).
@@ -141,6 +113,7 @@ Do bản tính loài sứa vốn không có não, mục tiêu tối thượng c�
 ## 🎵 Âm nhạc & Sản phẩm tiêu biểu
 
 ### Các bản Cover nổi bật
+
 * **【Sứa có Não - Cover】JANE DOE** *(Kenshi Yonezu, Hikaru Utada – Chainsaw Man: Reze Arc)*
 * **ただ君に晴れ (Tadakimi ni hare / Cloudless)** *(Yorushika Cover)*
 * **Mặt Trời Của Em (Acoustic ver)** *(Phương Ly ft. JustaTee Cover)*
@@ -148,6 +121,7 @@ Do bản tính loài sứa vốn không có não, mục tiêu tối thượng c�
 * **SAY RƯỢU (Yoriyoi / 寄り酔い)** *(Wanuka Cover)*
 
 ### Video & Shorts tiêu biểu
+
 * *SUWAKO NAO TRONG DIỆN MẠO HOÀN TOÀN MỚI !!!【NEW MODEL REVEAL | Sứa có Não】*
 * *【STREAM ĐẶC BIỆT】Unbox nút bạc*
 * *STREAM COSPLAY - CHÚC MỪNG SINH NHẬT SỨA!!!!!*
@@ -159,11 +133,11 @@ Do bản tính loài sứa vốn không có não, mục tiêu tối thượng c�
 
 * **Tên cộng đồng fan:** **Neuron** — bắt nguồn từ hình tượng "Sứa Có Não"; người hâm mộ chính là các tế bào thần kinh hợp lại tạo thành "bộ não" đồng hành và tiếp thêm năng lượng cho Sứa.
 * **Kênh & Nhóm do Fan vận hành:**
-  * Kênh Fanclips: [@SuwakoNaoCh](https://www.youtube.com/@SuwakoNaoCh)
-  * Nhóm Facebook Fan: [Cộng đồng Suwako Nao](https://www.facebook.com/groups/1765524037305173)
+    * Kênh Fanclips: [@SuwakoNaoCh](https://www.youtube.com/@SuwakoNaoCh)
+    * Nhóm Facebook Fan: [Cộng đồng Suwako Nao](https://www.facebook.com/groups/1765524037305173)
 * **Hệ thống Hashtag chính thức:**
-  * **Chung:** `#SuwakoNao` `#suaconao` `#Suwako_Nao`
-  * **Livestream:** `#SuwakoLive`
+    * **Chung:** `#SuwakoNao` `#suaconao` `#Suwako_Nao`
+    * **Livestream:** `#SuwakoLive`
 
 ---
 
