@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/umarin.jpg" alt="Umarin" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/umarin.jpg" alt="Umarin" width="260" />
 </p>
 
 <h1 align="center">Umarin</h1>

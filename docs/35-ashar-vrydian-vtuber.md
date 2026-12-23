@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/ashar-vrydian.jpg" alt="Ashar Vrydian" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/ashar-vrydian.jpg" alt="Ashar Vrydian" width="260" />
 </p>
 
 <h1 align="center">Ashar Vrydian</h1>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/shiroii-kato.jpg" alt="Shiroii Kato" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/shiroii-kato.jpg" alt="Shiroii Kato" width="260" />
 </p>
 
 <h1 align="center">Shiroii Kato</h1>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/arasora.jpg" alt="ARASORA (Ara Ashvale & Sora Ashvale)" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/arasora.jpg" alt="ARASORA (Ara Ashvale & Sora Ashvale)" width="260" />
 </p>
 
 <h1 align="center">ARASORA (Ara Ashvale & Sora Ashvale)</h1>

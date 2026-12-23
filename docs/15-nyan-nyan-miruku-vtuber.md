@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/nyan-nyan-miruku.jpg" alt="Nyan Nyan Miruku" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/nyan-nyan-miruku.jpg" alt="Nyan Nyan Miruku" width="260" />
 </p>
 
 <h1 align="center">Nyan Nyan Miruku</h1>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/tenan-haruhi.jpg" alt="Tenan Haruhi" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/tenan-haruhi.jpg" alt="Tenan Haruhi" width="260" />
 </p>
 
 <h1 align="center">Tenan Haruhi</h1>

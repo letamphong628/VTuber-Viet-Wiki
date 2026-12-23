@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/k-chan.jpg" alt="K CHAN" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/k-chan.jpg" alt="K CHAN" width="260" />
 </p>
 
 <h1 align="center">K CHAN</h1>

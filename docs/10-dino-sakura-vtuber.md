@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/dino-sakura.jpg" alt="Dino Sakura" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/dino-sakura.jpg" alt="Dino Sakura" width="260" />
 </p>
 
 <h1 align="center">Dino Sakura</h1>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/kagami-toki.jpg" alt="Kagami Toki" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/kagami-toki.jpg" alt="Kagami Toki" width="260" />
 </p>
 
 <h1 align="center">Kagami Toki</h1>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/kisaki-thien-tra.jpg" alt="Kisaki Thiên Trà" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/kisaki-thien-tra.jpg" alt="Kisaki Thiên Trà" width="260" />
 </p>
 
 <h1 align="center">Kisaki Thiên Trà</h1>

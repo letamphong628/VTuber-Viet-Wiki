@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/tani-kami.jpg" alt="Tani Kami" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/tani-kami.jpg" alt="Tani Kami" width="260" />
 </p>
 
 <h1 align="center">Tani Kami</h1>

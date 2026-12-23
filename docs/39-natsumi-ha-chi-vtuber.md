@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/natsumi-ha-chi.jpg" alt="Natsumi Hạ Chi" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/natsumi-ha-chi.jpg" alt="Natsumi Hạ Chi" width="260" />
 </p>
 
 <h1 align="center">Natsumi Hạ Chi</h1>

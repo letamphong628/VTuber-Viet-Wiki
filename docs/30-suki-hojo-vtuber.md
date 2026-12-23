@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/suki-hojo.jpg" alt="Suki Hojo" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/suki-hojo.jpg" alt="Suki Hojo" width="260" />
 </p>
 
 <h1 align="center">Suki Hojo</h1>

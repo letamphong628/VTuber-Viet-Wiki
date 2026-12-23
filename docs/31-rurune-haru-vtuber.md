@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/rurune-haru.jpg" alt="Rurune Haru" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/rurune-haru.jpg" alt="Rurune Haru" width="260" />
 </p>
 
 <h1 align="center">Rurune Haru</h1>

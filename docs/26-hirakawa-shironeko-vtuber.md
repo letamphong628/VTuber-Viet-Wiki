@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/hirakawa-shironeko.jpg" alt="Hirakawa Shironeko (Mèo Trắng)" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/hirakawa-shironeko.jpg" alt="Hirakawa Shironeko (Mèo Trắng)" width="260" />
 </p>
 
 <h1 align="center">Hirakawa Shironeko (Mèo Trắng)</h1>

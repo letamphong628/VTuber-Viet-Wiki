@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/IMG_0181.jpeg" alt="Iris Ch." width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/IMG_0181.jpeg" alt="Iris Ch." width="260" />
 </p>
 
 <h1 align="center">Iris Ch. (Iris Emperus)</h1>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/sua-co-nao.jpg" alt="Suwako Nao" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/sua-co-nao.jpg" alt="Suwako Nao" width="260" />
 </p>
 
 <h1 align="center">Suwako Nao</h1>

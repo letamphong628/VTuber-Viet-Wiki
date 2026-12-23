@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/hibiki-du-ca.jpg" alt="Hibiki Du Ca" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/hibiki-du-ca.jpg" alt="Hibiki Du Ca" width="260" />
 </p>
 
 <h1 align="center">Hibiki Du Ca</h1>

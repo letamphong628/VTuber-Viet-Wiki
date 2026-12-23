@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/chiem.jpg" alt="Chiem (Chiêm)" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/chiem.jpg" alt="Chiem (Chiêm)" width="260" />
 </p>
 
 <h1 align="center">Chiem (Chiêm)</h1>

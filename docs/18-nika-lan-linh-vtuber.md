@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/nika-lan-linh.jpg" alt="Nika Lan Linh" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/nika-lan-linh.jpg" alt="Nika Lan Linh" width="260" />
 </p>
 
 <h1 align="center">Nika Lan Linh</h1>

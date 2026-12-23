@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/suri-mukeki.jpg" alt="Suri Mukeki" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/suri-mukeki.jpg" alt="Suri Mukeki" width="260" />
 </p>
 
 <h1 align="center">Suri Mukeki</h1>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/kitou-an-sa.jpg" alt="Kitou An Sa" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/kitou-an-sa.jpg" alt="Kitou An Sa" width="260" />
 </p>
 
 <h1 align="center">Kitou An Sa</h1>

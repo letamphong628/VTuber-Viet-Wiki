@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/kanon.jpg" alt="KaNon (Misora Kanon)" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/kanon.jpg" alt="KaNon (Misora Kanon)" width="260" />
 </p>
 
 <h1 align="center">KaNon (Misora Kanon)</h1>

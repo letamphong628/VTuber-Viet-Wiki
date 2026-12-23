@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/mystr.jpg" alt="Mystr" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/mystr.jpg" alt="Mystr" width="260" />
 </p>
 
 <h1 align="center">Mystr (ミストガン)</h1>

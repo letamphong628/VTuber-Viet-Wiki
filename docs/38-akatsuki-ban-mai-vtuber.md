@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/akatsuki-ban-mai.jpg" alt="Akatsuki Ban Mai" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/akatsuki-ban-mai.jpg" alt="Akatsuki Ban Mai" width="260" />
 </p>
 
 <h1 align="center">Akatsuki Ban Mai</h1>

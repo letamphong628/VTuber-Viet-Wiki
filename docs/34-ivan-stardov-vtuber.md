@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/ivan-stardov.jpg" alt="Ivan Stardov" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/ivan-stardov.jpg" alt="Ivan Stardov" width="260" />
 </p>
 
 <h1 align="center">Ivan Stardov</h1>

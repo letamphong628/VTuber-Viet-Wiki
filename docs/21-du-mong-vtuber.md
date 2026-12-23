@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vtubervietwiki.github.io/images/du-mong.jpg" alt="Du Mộng" width="260" />
+  <img src="https://vtubervietwiki.neko.io.vn/images/du-mong.jpg" alt="Du Mộng" width="260" />
 </p>
 
 <h1 align="center">Du Mộng</h1>
