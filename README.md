@@ -27,7 +27,7 @@
 
 **VTuber Việt Wiki** là kho lưu trữ và tra cứu mở bằng tiếng Việt về cộng đồng **Virtual YouTuber (VTuber) tại Việt Nam**. Dự án hướng tới việc tổng hợp kiến thức cơ bản, hồ sơ chi tiết từng VTuber, các cột mốc phát triển, nhóm/dự án tiêu biểu và liên kết chính thức một cách gọn gàng, dễ đọc và dễ cập nhật.
 
-* **Truy cập trực tuyến:** [https://vtubervietwiki.github.io](https://vtubervietwiki.github.io)
+* **Truy cập trực tuyến:** [https://vtubervietwiki.neko.io.vn](https://vtubervietwiki.neko.io.vn)
 * **Nội dung chính hiện có:**
   * Giới thiệu tổng quan về VTuber (*VTuber Là Gì?*)
   * Hồ sơ chi tiết VTuber 
