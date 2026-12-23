@@ -2,7 +2,7 @@
   <img src="https://vtubervietwiki.github.io/images/IMG_0093.jpeg" alt="Kronus Genovius" width="260" />
 </p>
 
-<h1 align="center">🛡️ Kronus Genovius</h1>
+<h1 align="center">Kronus Genovius</h1>
 
 <p align="center">
   <a href="https://youtube.com/@kronusgenovius" target="_blank">

@@ -2,7 +2,7 @@
   <img src="https://vtubervietwiki.github.io/images/tani-kami.jpg" alt="Tani Kami" width="260" />
 </p>
 
-<h1 align="center">🐹 Tani Kami</h1>
+<h1 align="center">Tani Kami</h1>
 
 <p align="center">
   <a href="https://www.youtube.com/@tani_kami" target="_blank">
