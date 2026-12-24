@@ -49,6 +49,7 @@ markdown_extensions:
 nav:
   - Trang chủ: index.md
   - VTuber Là Gì?: 01-vtuber-la-gi.md
+  - Giới Thiệu Wiki: gioi-thieu.md
   - Các VTuber Việt Nam:
       - Các VTuber Việt Nam Hiện Tại: cac-vtuber-vietnam.md
       - Kronus Genovius: 02-kronus-genovius-vtuber.md
