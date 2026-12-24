@@ -7,7 +7,7 @@ description: Thông tin về chủ dự án, đội ngũ hỗ trợ, nguyên t�
 
 **VTuber Việt Wiki** ([vtubervietwiki.neko.io.vn](https://vtubervietwiki.neko.io.vn/)) là một dự án bách khoa toàn thư cộng đồng **độc lập, phi lợi nhuận**, được xây dựng nhằm tổng hợp, hệ thống hóa và lưu trữ thông tin về các **VTuber Việt Nam** — từ những nhà sáng tạo tự do (Indie), các dự án/nhóm VTuber đến các cột mốc và sự kiện nổi bật của cộng đồng.
 
-Trang web được vận hành bằng **Material for MkDocs** và lưu trữ thông qua **GitHub Pages**, hướng tới giao diện tra cứu nhanh chóng, rõ ràng, dễ đọc trên cả máy tính lẫn điện thoại.
+Trang web được thiết kế hướng tới giao diện tra cứu nhanh chóng, rõ ràng, dễ đọc và thân thiện trên cả máy tính lẫn điện thoại.
 
 !!! info "Tóm tắt nhanh"
     Đây là kho lưu trữ tham khảo do cộng đồng xây dựng. Dự án **không phải** trang web chính thức của bất kỳ công ty, nhóm quản lý hay cá nhân VTuber nào.
@@ -26,7 +26,7 @@ Tại VTuber Việt Wiki, chủ dự án trực tiếp phụ trách:
 
 1.  Định hướng nội dung, bố cục và tiêu chuẩn biên soạn cho toàn bộ hệ thống Wiki.
 2.  Kiểm duyệt thông tin, bảo vệ quyền riêng tư và xử lý các yêu cầu chỉnh sửa hoặc gỡ bỏ nội dung.
-3.  Quản trị kho mã nguồn, cấu hình MkDocs và quy trình tự động triển khai website.
+3.  Quản trị kỹ thuật, bảo trì và vận hành hệ thống website.
 
 ---
 
@@ -37,11 +37,11 @@ Tại VTuber Việt Wiki, chủ dự án trực tiếp phụ trách:
 | Thành viên / Nhóm | Vai trò | Phạm vi phụ trách |
 | :--- | :--- | :--- |
 | **Lê Tâm Phong** | Chủ dự án / Quản trị viên | Sáng lập, định hướng, biên tập nội dung, quản trị kỹ thuật & vận hành toàn bộ Wiki. |
-| **[Catty](./06-catty-support.md)** | Hỗ trợ tên miền & Đồng hành | Hỗ trợ về **tên miền riêng (`vtubervietwiki.neko.io.vn`)** và đồng hành hỗ trợ dự án cũng như cộng đồng VTuber. |
+| **[Catty](./06-catty-support.md)** | Hỗ trợ tên miền | Chỉ hỗ trợ phần **tên miền (`vtubervietwiki.neko.io.vn`)** cho website *(không tham gia biên tập hay hỗ trợ vận hành nội dung Wiki)*. |
 | **Cộng đồng đóng góp (Contributors)** | Biên tập viên tình nguyện | Đề xuất VTuber mới, bổ sung tư liệu/sự kiện công khai, báo lỗi chính tả, cập nhật liên kết và cột mốc hoạt động. |
 
 !!! tip "Lời cảm ơn"
-    Xin gửi lời cảm ơn chân thành đến **Catty** đã hỗ trợ phần tên miền cho dự án, cũng như toàn thể người xem, người hâm mộ và các thành viên trong cộng đồng VTuber Việt Nam đã đóng góp tư liệu để Wiki ngày càng hoàn thiện hơn.
+    Xin gửi lời cảm ơn chân thành đến **Catty** đã hỗ trợ phần tên miền cho website, cũng như toàn thể người xem, người hâm mộ và các thành viên trong cộng đồng VTuber Việt Nam đã đóng góp tư liệu để Wiki ngày càng hoàn thiện hơn.
 
 ---
 
@@ -54,7 +54,7 @@ Mọi bài viết và tư liệu trên **VTuber Việt Wiki** đều tuân thủ
 | **Tôn trọng nguồn công khai** | Ưu tiên thông tin được chính VTuber, quản lý, đơn vị chủ quản hoặc trang báo chí/sự kiện uy tín công bố công khai. Thông tin chưa được xác thực sẽ ghi chú rõ ràng *(Đang cập nhật)*. |
 | **Tuyệt đối bảo vệ quyền riêng tư** | **Nghiêm cấm** đăng tải, suy đoán hoặc phát tán thông tin đời tư cá nhân (*PL / Doxxing*), địa chỉ, số điện thoại, giấy tờ tùy thân, số tài khoản ngân hàng hoặc email cá nhân chưa được công khai. |
 | **Trung lập & Tôn trọng** | Biên soạn bằng văn phong khách quan, lịch sự, tránh công kích cá nhân, suy diễn ác ý hoặc kích động tranh cãi trong cộng đồng. |
-| **Quyền sử dụng tư liệu hình ảnh** | Các hình ảnh đại diện/tư liệu trong thư mục `images/` **chỉ được lưu trữ nhằm mục đích minh họa phi thương mại** ngay trên Wiki. Vui lòng **không** sao chép, trích xuất hay tự ý phát tán lại khi chưa có sự cho phép của chủ sở hữu/VTuber liên quan. |
+| **Quyền sử dụng tư liệu hình ảnh** | Các hình ảnh đại diện và tư liệu minh họa hiển thị trên Wiki **chỉ phục vụ mục đích tra cứu, giới thiệu phi thương mại**. Vui lòng **không** sao chép, trích xuất hay tự ý phát tán lại khi chưa có sự cho phép của chủ sở hữu/VTuber liên quan. |
 
 ---
 
@@ -91,8 +91,8 @@ Nếu bạn muốn đóng góp thêm hồ sơ VTuber Việt Nam, cập nhật s�
 
 *   **Chủ dự án / Quản trị viên:** Lê Tâm Phong
 *   **Website chính thức:** [https://vtubervietwiki.neko.io.vn/](https://vtubervietwiki.neko.io.vn/)
-*   **Kho mã nguồn / Góp ý (GitHub Issues):** *(Đang cập nhật đường dẫn mới — có thể bổ sung sau khi đổi tên repository)*
-*   **Kênh liên hệ trực tiếp (Email / Discord / Facebook):** *(Chủ dự án bổ sung khi muốn công khai)*
+*   **ID Discord:** `07.04.04`
+*   **Cộng Đồng Hỗ Trợ (Discord):** [https://discord.gg/EGBxgbTSsG](https://discord.gg/EGBxgbTSsG)
 
 ---
 
