@@ -43,17 +43,17 @@
 
 ## 📑 Mục lục
 
-1. [Hồ sơ nhân vật (Infobox)](#-hồ-sơ-nhân-vật-infobox)
-2. [Cốt truyện & Bối cảnh (Lore)](#-cốt-truyện--bối-cảnh-lore)
-3. [Tính cách & Nội dung kênh](#-tính-cách--nội-dung-kênh)
-4. [Các phiên bản Model & Đội ngũ thiết kế](#-các-phiên-bản-model--đội-ngũ-thiết-kế)
-5. [Lịch sử hoạt động & Cột mốc](#-lịch-sử-hoạt-động--cột-mốc)
-6. [Sự kiện nổi bật](#-sự-kiện-nổi-bật)
-7. [Âm nhạc & Sản phẩm tiêu biểu](#-âm-nhạc--sản-phẩm-tiêu-biểu)
-8. [Cộng đồng người hâm mộ & Hashtag](#-cộng-đồng-người-hâm-mộ--hashtag)
-9. [Thông tin thêm (Trivia)](#-thông-tin-thêm-trivia)
-10. [Quy tắc phòng chat](#-quy-tắc-phòng-chat)
-11. [Liên kết chính thức](#-liên-kết-chính-thức)
+1. [Hồ sơ nhân vật (Infobox)](#ho-so-nhan-vat-infobox)
+2. [Cốt truyện & Bối cảnh (Lore)](#cot-truyen-boi-canh-lore)
+3. [Tính cách & Nội dung kênh](#tinh-cach-noi-dung-kenh)
+4. [Các phiên bản Model & Đội ngũ thiết kế](#cac-phien-ban-model-oi-ngu-thiet-ke)
+5. [Lịch sử hoạt động & Cột mốc](#lich-su-hoat-ong-cot-moc)
+6. [Sự kiện nổi bật](#su-kien-noi-bat)
+7. [Âm nhạc & Sản phẩm tiêu biểu](#am-nhac-san-pham-tieu-bieu)
+8. [Cộng đồng người hâm mộ & Hashtag](#cong-ong-nguoi-ham-mo-hashtag)
+9. [Thông tin thêm (Trivia)](#thong-tin-them-trivia)
+10. [Quy tắc phòng chat](#quy-tac-phong-chat)
+11. [Liên kết chính thức](#lien-ket-chinh-thuc)
 
 ---
 
