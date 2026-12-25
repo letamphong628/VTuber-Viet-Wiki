@@ -32,3 +32,9 @@
   * Giới thiệu tổng quan về VTuber (*VTuber Là Gì?*)
   * Hồ sơ chi tiết VTuber 
   * Danh sách tổng hợp các VTuber Việt Nam *(mở rộng liên tục)*
+
+—Dành Cho Những Người Đã Tìm Được Repo Github Tại Đây—
+- Tôi (Tác Giả Chủ Dự Án): Yêu cầu bạn như sau:
+- Không Fork Dự Án
+- Không Tự Ý Sử Dụng Hình Ảnh Profiles Của VTuber Có Trong Repo
+- Liên Hệ: ID Discord:07.04.04
