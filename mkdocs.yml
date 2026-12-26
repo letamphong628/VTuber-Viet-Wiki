@@ -10,6 +10,14 @@ theme:
     code: JetBrains Mono
   icon:
     logo: material/book-open-page-variant
+    previous: material/arrow-left-circle-outline
+    next: material/arrow-right-circle-outline
+    top: material/arrow-up-circle-outline
+    admonition:
+      note: material/pencil-circle-outline
+      info: material/information-outline
+      tip: material/lightbulb-on-outline
+      warning: material/alert-circle-outline
   palette:
     # Chế độ Sáng (Light mode)
     - media: "(prefers-color-scheme: light)"
@@ -28,18 +36,41 @@ theme:
         icon: material/brightness-4
         name: Chuyển sang chế độ sáng
   features:
+    - navigation.instant
+    - navigation.instant.progress
     - navigation.tracking
     - navigation.top
     - navigation.indexes
+    - navigation.footer
+    - toc.follow
     - search.suggest
     - search.highlight
+    - search.share
     - content.code.copy
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/extra.js
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/EGBxgbTSsG
+      name: Cộng đồng Hỗ trợ VTuber Việt Wiki (Discord)
+
+copyright: "© 2026 VTuber Việt Wiki"
 
 markdown_extensions:
   - attr_list
   - md_in_html
   - admonition
   - tables
+  - toc:
+      permalink: "#"
+      permalink_title: Sao chép liên kết đến mục này
   - pymdownx.details
   - pymdownx.superfences
   - pymdownx.emoji:
@@ -118,3 +149,35 @@ nav:
       - Su With Game: 65-su-with-game-vtuber.md
       - Mei Nekomura: 66-mei-nekomura-vtuber.md
       - Cỏ / Kusa (AI VTuber): 67-co-kusa-ai-vtuber.md
+      - Quạt Giấy Ame: 68-quat-giay-ame-vtuber.md
+      - Kawaru: 69-kawaru-vtuber.md
+      - Cherizt Chan: 70-cherizt-chan-vtuber.md
+      - Lucadia Lady: 71-lucadia-lady-vtuber.md
+      - Syrin: 72-syrin-vtuber.md
+      - Yuniva Blue: 73-yuniva-blue-vtuber.md
+      - A Dũng: 74-a-dung-vtuber.md
+      - Morie: 75-morie-vtuber.md
+      - Koufuku【Mugen】: 76-koufuku-vtuber.md
+      - Sứa Pollo: 77-sua-pollo-vtuber.md
+      - Isurugi Ayami: 78-isurugi-ayami-vtuber.md
+      - Otonashi Rei: 79-otonashi-rei-vtuber.md
+      - M4Subaru: 80-m4subaru-vtuber.md
+      - Yin Yin: 81-yin-yin-vtuber.md
+      - Iwari Ini: 82-iwari-ini-vtuber.md
+      - Kawano Zuni: 83-kawano-zuni-vtuber.md
+      - Fuyuki Inari: 84-fuyuki-inari-vtuber.md
+      - Ká Vàng: 85-ka-vang-vtuber.md
+      - Meeliin: 86-meeliin-vtuber.md
+      - Aiko Himegimi: 87-aiko-himegimi-vtuber.md
+      - Gumi Gumi: 88-gumi-gumi-vtuber.md
+      - Unknown04: 89-unknown04-vtuber.md
+      - Bún Sus: 90-bun-sus-vtuber.md
+      - Lychnis Viscaria (HideKiri): 91-lychnis-viscaria-vtuber.md
+      - MizuAki: 92-mizuaki-vtuber.md
+      - ViviLuci: 93-viviluci-vtuber.md
+      - Tamavtuber: 94-tamavtuber-vtuber.md
+      - Yurika Hakane: 95-yurika-hakane-vtuber.md
+      - Beruchama: 96-beruchama-vtuber.md
+      - Aoki Sorano: 97-aoki-sorano-vtuber.md
+      - Mochika Usagi: 98-mochika-usagi-vtuber.md
+      - Kaito Kazeumi: 99-kaito-kazeumi-vtuber.md

@@ -22,11 +22,15 @@ description: Cổng thông tin tổng hợp về các VTuber Việt Nam.
 
     Tổng hợp tiểu sử, ngày ra mắt (Debut), phong cách nội dung, thiết kế nhân vật (Mama/Papa) và các kênh hoạt động chính thức của các VTuber tự do.
 
+    [:material-arrow-right: Xem danh sách VTuber](cac-vtuber-vietnam.md){ .vvw-card-link }
+
 -   :material-domain:{ .lg .middle } **Công ty & Nhóm VTuber**
 
     ---
 
     Thông tin về các công ty quản lý, dự án nhóm, các thế hệ (Gen) đã ra mắt và những cột mốc đáng chú ý của cộng đồng VTuber Việt Nam.
+
+    [:material-arrow-right: Khám phá các dự án](cac-vtuber-vietnam.md#3-vtuber-thuoc-cac-du-an-cong-ty-tieu-bieu){ .vvw-card-link }
 
 -   :material-book-alphabet:{ .lg .middle } **Thuật ngữ & Văn hóa VTuber**
 
@@ -34,11 +38,15 @@ description: Cổng thông tin tổng hợp về các VTuber Việt Nam.
 
     Giải thích dễ hiểu các khái niệm quen thuộc như *Debut, Lore, Live2D, 3D, Model, Graduation, Fanname* dành cho người mới bắt đầu.
 
--   :material-calendar-star:{ .lg .middle } **Sự kiện & Cột mốc**
+    [:material-arrow-right: Tìm hiểu VTuber là gì](01-vtuber-la-gi.md){ .vvw-card-link }
+
+-   :material-calendar-star:{ .lg .middle } **Giới thiệu & Nguyên tắc**
 
     ---
 
-    Lưu giữ những sự kiện cộng đồng, buổi hòa nhạc trực tuyến (Concert), các đợt hợp tác (Collab) và dấu ấn phát triển qua từng giai đoạn.
+    Thông tin về người xây dựng dự án, cách thức đóng góp, hỗ trợ tên miền và các nguyên tắc miễn trừ trách nhiệm của cộng đồng.
+
+    [:material-arrow-right: Xem trang giới thiệu](gioi-thieu.md){ .vvw-card-link }
 
 </div>
 
@@ -60,7 +68,8 @@ Tại Việt Nam, cộng đồng VTuber đang phát triển rất nhanh với nh
 
 *   **Tìm kiếm nhanh:** Nhấn vào thanh tìm kiếm ở góc trên cùng để gõ tên VTuber, nhóm hoặc thuật ngữ bạn muốn tra cứu.
 *   **Đổi chế độ Sáng / Tối:** Nhấn vào biểu tượng **Mặt trời / Mặt trăng** trên thanh tiêu đề để chuyển đổi giao diện bảo vệ mắt khi đọc ban đêm.
-*   **Điều hướng:** Sử dụng thanh menu phía trên (trên máy tính) hoặc nút menu 3 gạch ở góc trái (trên điện thoại) để chuyển giữa các chuyên mục.
+*   **Cài đặt giao diện:** Nhấn vào biểu tượng **bánh răng** ở góc trên bên phải thanh tiêu đề để tùy chỉnh **độ bo góc**, **khung ảnh đại diện**, **tông màu nhấn**, **cỡ chữ**, **hiệu ứng chuyển động**, **chế độ đọc rộng**, **thanh tiến trình đọc** hoặc chọn **Khám phá VTuber ngẫu nhiên**.
+*   **Điều hướng:** Sử dụng thanh menu bên trái (trên máy tính) hoặc nút menu 3 gạch ở góc trái (trên điện thoại) để chuyển giữa các chuyên mục.
 
 ---
 
